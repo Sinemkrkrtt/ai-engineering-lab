@@ -1,0 +1,19 @@
+{
+    "total_valid_transactions": 392471,
+    "total_anomalies_detected": 221,
+    "total_revenue": 8746823.86,
+    "top_5_countries": {
+        "United Kingdom": 7184136.17,
+        "Netherlands": 285056.34,
+        "EIRE": 261723.12,
+        "Germany": 225490.07,
+        "France": 198466.89
+    },
+    "top_5_products": {
+        "PAPER CRAFT , LITTLE BIRDIE": 80995,
+        "MEDIUM CERAMIC TOP STORAGE JAR": 77916,
+        "WORLD WAR 2 GLIDERS ASSTD DESIGNS": 54319,
+        "JUMBO BAG RED RETROSPOT": 46078,
+        "WHITE HANGING HEART T-LIGHT HOLDER": 36706
+    }
+}
